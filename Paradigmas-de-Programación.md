@@ -1,0 +1,1 @@
+toda consulta debe tener su bibliografia

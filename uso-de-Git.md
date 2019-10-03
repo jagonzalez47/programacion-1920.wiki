@@ -1,5 +1,5 @@
 # Conociendo uso de Git
-![LOJA](https://raw.githubusercontent.com/jagonzalez47/programacion-1920/master/loja.jpg)
+<img src="https://raw.githubusercontent.com/jagonzalez47/programacion-1920/master/loja.jpg" width="800">
 
 ## listado de comandos principales
 
@@ -13,3 +13,5 @@
 1. * git push
 1. * git status
 1. * git pull [actualizar cambios que esta en el servidor]
+
+![LOJA](https://raw.githubusercontent.com/jagonzalez47/programacion-1920/master/loja.jpg)

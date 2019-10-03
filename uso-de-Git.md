@@ -1,4 +1,5 @@
 # Conociendo uso de Git
+![LOJA](https://raw.githubusercontent.com/jagonzalez47/programacion-1920/master/loja.jpg)
 
 ## listado de comandos principales
 

@@ -1,7 +1,7 @@
 # Paradigmas de Programación
 El termino paradigma corresponde a un modelo o conjunto de esquemas que permiten tener una determinada visión para resolver un problema que sea aceptado por una comunidad especifica.
 El paradigma hace treinta años era consulta bibliográfica, hoy en el paradigma es consulta de Internet.
-Resumiendo a todo esto el paradigma es un conjunto de patrones que nos ayudan a solucionar problemas, crear programas entre ellos se encuentran
+Resumiendo a todo esto el paradigma es un conjunto de patrones que nos ayudan a solucionar problemas, crear programas entre ellos se encuentran:
 * Programación imperativa
 * Programación funcional
 * Programación lógica

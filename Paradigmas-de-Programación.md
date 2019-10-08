@@ -1,7 +1,14 @@
+## ¿Que es un paradigma?
+El paradigma empezó a ser termino común en el vocabulario científico y en la expresiones filosóficas cuando era necesario hablar de modelos o patrones.
+## ¿Que es la programación?
+La programación es el proceso de tomar un código y codificarlo para una notación, en un lenguaje de programación, de manera que pueda ser ejecutado por una computadora. (Sin algoritmo no puede haber un programa.)
+## ¿Que es el lenguaje de programación?
+Es un lenguaje formal el cual se utiliza para que una computadora, celular, tableta o cualquier dispositivo electrónico generen diferentes clases de datos.
+Según el indice **TIOBE**, que es elaborado por una empresa de software holandesa que se especializa en el seguimiento y calidad de los programas informáticos.Hizo un seguimiento y dio la conclusión que existen mas 300 millones de códigos de diversos programas informáticos por día, que se actualizan mes a mes.
 # Paradigmas de Programación
 El termino paradigma corresponde a un modelo o conjunto de esquemas que permiten tener una determinada visión para resolver un problema que sea aceptado por una comunidad especifica.
 El paradigma hace treinta años era consulta bibliográfica, hoy en el paradigma es consulta de Internet.
-Resumiendo a todo esto el paradigma es un conjunto de patrones que nos ayudan a solucionar problemas, crear programas entre ellos se encuentran:
+Resumiendo, a todo esto, el paradigma es un conjunto de patrones que nos ayudan a solucionar problemas, crear programas entre ellos se encuentran:
 * Programación imperativa
 * Programación funcional
 * Programación lógica
@@ -19,7 +26,14 @@ Ejemplo: Prolog
 Es un lenguaje de programación que esta orientada a objetos puede ser imperativo funcional o lógico.
 Ejemplo de LOO: Smalltalk, C++, Java.
 
-# Bibliografia
-https://www.ecoeediciones.com/wp-content/uploads/2017/11/Programaci%C3%B3n-imperativa-con-lenguaje-C.pdf
+# Bibliográfia
 
-https://s3.amazonaws.com/academia.edu.documents/38609102/introduccion_a_la_programacion_teoria_y_practica.pdf?response-content-disposition=inline%3B%20filename%3DIntroduccion_a_la_Programacion._Teoria_y.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWOWYYGZ2Y53UL3A%2F20191006%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20191006T033633Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=d80c1b7d22c9fdba63c02a204d2dbedcf4c51ef0fa904407741c0630450c511f
+https://definicion.de/paradigma/
+
+https://n9.cl/2exg
+
+https://n9.cl/z5l3
+
+https://n9.cl/lprf
+
+https://n9.cl/f1yb
